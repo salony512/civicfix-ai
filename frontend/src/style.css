@@ -1,0 +1,5 @@
+body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:16px;background:#fff;color:#1d2733}
+h1{background:#ffcc00;padding:12px 16px;border-left:12px solid #1d2733}
+input,select,textarea,button{font:inherit;padding:8px;margin:4px 0;box-sizing:border-box}
+textarea{width:100%}button{background:#1d2733;color:#fff;border:0;cursor:pointer}
+.map{height:320px}li{border-bottom:1px solid #ccd;padding:10px 0;list-style:none}ul{padding:0}img{max-width:160px;display:block}
